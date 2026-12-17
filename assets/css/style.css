@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+    color: #926239;
+}
+
+header {
+    height: 100vh;
+    background-image: url(../images/beachshowcase.jpg);
+    background-repeat: none;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 250px;
+}
+
+h1 {
+    font-size: 50px; 
+    margin-bottom: 7px;
+}
+
+p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+a.button {
+    display: inline-block;
+    font-size: 18px;
+    color: #926239;
+    border: 1px solid #926239;
+    padding: 15px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
