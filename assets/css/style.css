@@ -7,16 +7,16 @@
 body {
     font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;
     color: #926239;
+    height: 100vh;
 }
 
 header {
-    height: auto;
     background-image: url(../images/beachshowcase.jpg);
     background-repeat: none;
     background-size: cover;
     background-position: center;
     text-align: center;
-    padding: 270px;
+    padding: 270px 20px;
 }
 
 h1 {
@@ -39,44 +39,37 @@ a.button {
     text-decoration: none;
 }
 
-section.first {
+.first {
     background: #926239;
     color: #fff;
     text-align: center;
 }
 
-p.first {
-    font-size: 17px;
-    padding: 20px;
-    line-height: 1.6
-}
-
-section.second { 
-    background: #fff;
-    color: #926239;;
+.second { 
+    background: #f9f9f9;
+    color: #926239;
     text-align: center;
 }
 
-p.second {
+p.first, p.second {
     font-size: 17px;
     padding: 20px;
     line-height: 1.6
 }
 
-section.third {
+.third {
     font-size: 0;
 }
 
-section.third p{
+.third p{
     display: inline-block;
-    vertical-align: top;
     width: calc(100% / 3);
     font-size: 17px;
     padding: 20px;
     line-height: 1.6
 }
 
-p.third_one {
+p.third_one, p.third_third {
     background: #926239;
     color: #fff;
 }
@@ -84,10 +77,5 @@ p.third_one {
 p.third_second {
     background: #fff;
     color: #926239; 
-}
-
-p.third_third {
-    background: #926239;
-    color: #fff;
 }
 
