@@ -10,13 +10,13 @@ body {
 }
 
 header {
-    height: 100vh;
+    height: auto;
     background-image: url(../images/beachshowcase.jpg);
     background-repeat: none;
     background-size: cover;
     background-position: center;
     text-align: center;
-    padding: 250px;
+    padding: 270px;
 }
 
 h1 {
@@ -24,7 +24,7 @@ h1 {
     margin-bottom: 7px;
 }
 
-p {
+p.header {
     font-size: 20px;
     margin-bottom: 20px;
 }
@@ -37,5 +37,57 @@ a.button {
     padding: 15px 20px;
     border-radius: 10px;
     text-decoration: none;
+}
+
+section.first {
+    background: #926239;
+    color: #fff;
+    text-align: center;
+}
+
+p.first {
+    font-size: 17px;
+    padding: 20px;
+    line-height: 1.6
+}
+
+section.second { 
+    background: #fff;
+    color: #926239;;
+    text-align: center;
+}
+
+p.second {
+    font-size: 17px;
+    padding: 20px;
+    line-height: 1.6
+}
+
+section.third {
+    font-size: 0;
+}
+
+section.third p{
+    display: inline-block;
+    vertical-align: top;
+    width: calc(100% / 3);
+    font-size: 17px;
+    padding: 20px;
+    line-height: 1.6
+}
+
+p.third_one {
+    background: #926239;
+    color: #fff;
+}
+
+p.third_second {
+    background: #fff;
+    color: #926239; 
+}
+
+p.third_third {
+    background: #926239;
+    color: #fff;
 }
 
