@@ -19,6 +19,7 @@ header {
     padding: 270px 20px;
 }
 
+
 h1 {
     font-size: 50px; 
     margin-bottom: 7px;
@@ -37,6 +38,11 @@ a.button {
     padding: 15px 20px;
     border-radius: 10px;
     text-decoration: none;
+}
+
+a.button:hover{
+    background-color: #926239;
+    color: #fff;
 }
 
 .first {
